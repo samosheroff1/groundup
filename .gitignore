@@ -1,0 +1,6 @@
+# Local tools — keep these out of the GitHub repo
+.venv/
+.vscode/
+__pycache__/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About us — GroundUp</title>
+  <meta name="description" content="Growing Pershing Square / Biddy Mason from the ground up, together with the community.">
+  <link rel="icon" href="assets/images/0_shared/logo.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="about">
+  <div id="site-header" data-include="header"></div>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="page-hero about-hero bg-cream">
+      <div class="container grid-2">
+        <div>
+          <p class="kicker-row"></p>
+          <h1>Growing The Square From The Ground Up</h1>
+          <p class="lead">We're here to build towards a brighter future for Pershing / Biddy Mason Square, together with the community</p>
+        </div>
+        <div class="photo reveal">
+          <span class="deco" data-icon="main/squares" aria-hidden="true"></span>
+          <img src="assets/images/2_about/hero-planting.jpg" alt="Volunteers planting agaves along a ramp in Pershing Square" width="447" height="447">
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHY PERSHING SQUARE ================= -->
+    <section class="section why">
+      <div class="container">
+        <h2>Why Pershing Square / Biddy Mason?</h2>
+        <p class="lead">Sitting at the crossroads of Downtown, this park represents the health of the city as a whole. When we take care of the park, we take care of our shared city heritage.</p>
+
+        <!-- Axon with clickable neighborhood labels.
+             Each button: style="left:% ; top:%" positions it on the drawing,
+             data-title / data-text = what pops up. -->
+        <p class="axon-hint">Tap a neighborhood label to learn how it connects to the Square.</p>
+        <div class="axon reveal" id="axon">
+          <img src="assets/images/2_about/axon-neighborhoods.jpg" alt="Axonometric drawing of Pershing Square and the surrounding downtown districts" width="2560" height="1440" loading="lazy">
+          <div class="axon-hotspots">
+            <button style="left:48%;top:13%;background:#cdeee3" data-title="Financial District" data-text="Office towers and lunchtime crowds — thousands of workers within a five-minute walk of the park.">Financial<br>District</button>
+            <button style="left:13%;top:42%;background:#cdeee3" data-title="Jewelry District (office)" data-text="A dense hub of small, often family-run businesses — natural partners for storefront activations.">Jewelry District<br>(Office)</button>
+            <button style="left:82%;top:36%;background:#cdeee3" data-title="Bunker Hill (office)" data-text="Cultural institutions and offices up the hill, connected to the Square by Metro and stairways.">Bunker Hill<br>(Office)</button>
+            <button style="left:30%;top:84%;background:#cfe7f8" data-title="To Historic Core (mixed)" data-text="Theatres, lofts and restaurants along Broadway and Spring — and the path toward Biddy Mason Park.">To Historic Core<br>(Mixed)</button>
+            <button style="left:72%;top:88%;background:#fbe9bf" data-title="Mixed-use residential" data-text="New residential towers bring neighbors who need a backyard: shade, play space and everyday amenities.">Mixed-use<br>Residential</button>
+          </div>
+          <div class="axon-tip" id="axon-tip" role="status"></div>
+          <button class="expand-btn" data-lightbox="assets/images/2_about/axon-neighborhoods.jpg" data-caption="Pershing Square at the crossroads of Downtown" aria-label="Enlarge drawing">
+            <svg viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STORY ================= -->
+    <section class="section bg-cream">
+      <div class="container">
+        <h2>The Ground Up Story</h2>
+        <div class="story-grid">
+          <div class="story-photo reveal">
+            <img src="assets/images/2_about/story-model-workshop.jpg" alt="Students and stakeholders gathered around a white physical model of downtown" width="400" height="500" loading="lazy">
+          </div>
+          <div class="reveal">
+            <p class="pullquote">The park would be a lovely place if we just took a bit better care of it.</p>
+            <p>Ground Up started as part of a collaborative effort between the DTLA Alliance and the Harvard Graduate School of Design to revitalize downtown through the urban realm.</p>
+            <p>Out of conversations with residents, city stakeholders, and vacant space practitioners, this project arose in response to community interest in Pershing Square / Biddy Mason Park.</p>
+            <p>Everyone has a stake in the park. It's up to us to take care of it.</p>
+          </div>
+        </div>
+
+        <!-- ================= VALUES (click "See what this looks like" to expand) ================= -->
+        <div style="margin-top:clamp(60px,9vw,110px)">
+          <p class="eyebrow">Our values</p>
+          <h2>What we stand for</h2>
+        </div>
+        <div class="values">
+
+          <article class="value reveal">
+            <div class="value-head">
+              <div>
+                <h3>Dignified Civic Commons</h3>
+                <p>Fulfilling the promise of shared public space</p>
+              </div>
+              <div class="icon-combo" aria-hidden="true">
+                <span data-icon="extra/clover" style="color:var(--sky-tint);width:64px;height:64px;left:0;top:0"></span>
+                <span data-icon="main/arch-nested" style="color:var(--ink);width:72px;height:90px;left:46px;top:28px"></span>
+              </div>
+            </div>
+            <button class="value-toggle" aria-expanded="false"><span class="plus" aria-hidden="true"></span> See what this looks like</button>
+            <div class="value-body"><div>
+              <div class="value-detail">
+                <article><h4>Right to the park</h4><p>Participatory planning, baseline agreements and capacity building so every neighbor has a say.</p></article>
+                <article><h4>Public-private stewardship</h4><p>Shared, semi-permanent amenities — shade, seating, restrooms — cared for by park and storefront partners together.</p></article>
+                <article><h4>Regulatory streamlining</h4><p>A single front door for shared park programming, treating the Square and its edges as one public realm.</p></article>
+              </div>
+            </div></div>
+          </article>
+
+          <article class="value reveal">
+            <div class="value-head">
+              <div>
+                <h3>Visionary Incrementalism</h3>
+                <p>Moving towards big goals while delivering short-term value</p>
+              </div>
+              <div class="icon-combo" aria-hidden="true">
+                <span data-icon="extra/heart-outline" style="color:var(--sunset-tint);width:80px;height:72px;left:0;top:0"></span>
+                <span data-icon="main/rainbow" style="color:var(--ink);width:92px;height:60px;left:40px;top:40px;transform:rotate(90deg)"></span>
+              </div>
+            </div>
+            <button class="value-toggle" aria-expanded="false"><span class="plus" aria-hidden="true"></span> See what this looks like</button>
+            <div class="value-body"><div>
+              <div class="value-detail">
+                <article><h4>Start with a single space</h4><p>One storefront, one season — like our Welcome Space in the Title Guarantee Building.</p></article>
+                <article><h4>Tailored activation types</h4><p>From 2–4 week proof-of-concept pop-ups to 1–3 month residencies that test what fits.</p></article>
+                <article><h4>Align with city timelines</h4><p>Building toward the 2028 Olympics and beyond, so every short-term win adds up.</p></article>
+              </div>
+            </div></div>
+          </article>
+
+          <article class="value reveal">
+            <div class="value-head">
+              <div>
+                <h3>Entrepreneurial Creativity</h3>
+                <p>Connecting the park to its surroundings through temporary use of vacant spaces</p>
+              </div>
+              <div class="icon-combo" aria-hidden="true">
+                <span data-icon="extra/flower" style="color:var(--sky-tint-2);width:56px;height:56px;left:56px;top:0"></span>
+                <span data-icon="main/squares" style="color:#a86c00;width:82px;height:82px;left:10px;top:24px"></span>
+              </div>
+            </div>
+            <button class="value-toggle" aria-expanded="false"><span class="plus" aria-hidden="true"></span> See what this looks like</button>
+            <div class="value-body"><div>
+              <div class="value-detail">
+                <article><h4>Draw on existing permits</h4><p>Match each empty space with uses it's already allowed to host: retail, café, gallery, restaurant.</p></article>
+                <article><h4>The possibilities of empty space</h4><p>Coworking, markets, performance, exhibitions, rest space — curated around community needs.</p></article>
+                <article><h4>New pathways</h4><p>Programs like Vacant to Vibrant and streamlined temporary-use permits make it easier to open the door.</p></article>
+              </div>
+            </div></div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ROADMAP =================
+         On wide screens this shows as one timeline. When it doesn't fit, it
+         becomes a sideways-scrolling strip with a "Tap or swipe" button.
+         Each .milestone: style="left:%" = position along the timeline. -->
+    <section class="section roadmap" id="roadmap">
+      <div class="container head-outside">
+        <p class="eyebrow">Our Roadmap</p>
+        <h2>Planning for the future</h2>
+      </div>
+      <!-- On narrower screens the timeline scrolls sideways: swipe it, or tap the button -->
+      <div class="container roadmap-cta-row">
+        <button type="button" class="btn roadmap-more" id="roadmap-more">Tap or swipe to see more <svg data-arrow></svg></button>
+      </div>
+      <div class="roadmap-scroller" id="roadmap-scroller">
+        <div class="roadmap-sticky" id="roadmap-strip-scroll">
+          <div class="roadmap-track" id="roadmap-track">
+
+            <div class="milestone top" style="left:1.6%">
+              <span class="when">2027 Q1</span>
+              <h4>Permitting reform</h4>
+              <p>Advocate for desired uses as LA City plans AB 1679 compliance</p>
+              <h4 class="alt">Targeted awareness</h4>
+              <p class="alt">Contact landlords, prospective tenants to build leads</p>
+              <h4>Set up organization</h4>
+              <p>Identify personnel, contracts for key partnerships, parks support</p>
+            </div>
+
+            <div class="milestone top" style="left:31.4%">
+              <span class="when">2027 Q3</span>
+              <h4 class="alt">Launch first cohort</h4>
+              <p class="alt">Target first popup opening for mid-late summer, ideally for July anime convention/August Pride</p>
+              <h4>Concert series revamp</h4>
+              <p>Coordinate opening hours and programs with concert series, incorporate weeklong programs</p>
+              <h4>Temporary planting</h4>
+            </div>
+
+            <div class="milestone top" style="left:69.4%">
+              <span class="when">2028 Q1–2</span>
+              <h4 class="alt">Prep Olympics Summer</h4>
+              <p class="alt">Secure larger permits, work with LA28</p>
+              <h4>Deeper park greening</h4>
+              <p>Target crossover investments</p>
+            </div>
+
+            <img class="roadmap-strip" src="assets/images/2_about/timeline-strip.png" alt="Photo collage: community meetings, crowds in the park, a storefront gallery, planting and Olympic preparations" width="1509" height="198">
+
+            <div class="milestone bottom" style="left:17.8%">
+              <span class="when">2027 Q2</span>
+              <h4>Establish first cohort &amp; sites</h4>
+              <p>Assemble tenant group; identify &amp; secure starter site</p>
+              <h4>Publicity Campaign</h4>
+              <p>Launch website, social cross-promotion, personal outreach to tenants</p>
+              <h4>Participatory planning</h4>
+              <p>Engage the public with in-park planning events</p>
+            </div>
+
+            <div class="milestone bottom" style="left:52.2%">
+              <span class="when">2027 Q4</span>
+              <h4 class="alt">Meet me at Pershing: Winter</h4>
+              <p class="alt">Create "Christmas Village" around park surrounding ice skating rink</p>
+            </div>
+
+            <div class="milestone bottom" style="left:84.8%;width:15%">
+              <span class="when">2028 Q3–2029</span>
+              <h4 class="alt">Scale the model</h4>
+              <p class="alt">Bridge vacant space model throughout BID as previous spaces lease up</p>
+            </div>
+
+          </div>
+          <div class="roadmap-progress" aria-hidden="true"><span id="roadmap-bar"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- "Want to get involved?" breaker — shared, edit it in partials/get-involved.html -->
+    <div data-include="get-involved"></div>
+
+    <div data-include="newsletter"></div>
+  </main>
+
+  <div data-include="footer"></div>
+
+  <script src="js/vendor/js-yaml.umd.min.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/about.js"></script>
+</body>
+</html>

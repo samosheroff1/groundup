@@ -1,0 +1,242 @@
+# =====================================================================
+#  PARCEL VIEWER (Get Involved page) — DEMONSTRATION DATA
+#  Building shapes + heights are real (LA County building footprints,
+#  content/map/buildings.geojson). Everything else here — owners,
+#  vacancy, history, incentives — is placeholder content for the studio.
+# ---------------------------------------------------------------------
+#  status:     vacant | popup | soon | active
+#              (Vacant retail · Pop-up ready · Activation underway · Active)
+#  footprint:  the building's ID in buildings.geojson. To find a building's
+#              ID, hold Alt (Option on Mac) and click it on the map.
+#  photo:      leave blank ("") to show a placeholder until you add one.
+#              Put parcel photos in assets/images/5_get-involved/parcels/
+#  history_image: optional small black & white photo
+# =====================================================================
+
+- id: title-guarantee
+  footprint: "485377840328"
+  name: Title Guarantee Building
+  address: 411 W 5th St
+  owner: Zacuto Group
+  leased_by: Pacific Properties Management
+  phone: (213) 555-0141
+  updated: October 2026
+  status: vacant
+  size: Large
+  built: 1930
+  vacancy: 5 years
+  history:
+    - [2010, Leasing Gallery]
+    - [2016, Starbucks]
+    - [2021, Vacant]
+  character: Originally the home of the LA Library, this parcel was one of the first residential conversions under Downtown LA's Adaptive Reuse Ordinance.
+  history_image: assets/images/5_get-involved/parcels/historic-library-building.jpg
+  eligibility:
+    - Designated Historic-Cultural Monument
+    - No active liens
+    - Zoned for community-serving retail
+  incentives:
+    - City permitting facilitation
+    - Eligible for community grants
+    - Vacant to Vibrant target zone
+  photo: assets/images/5_get-involved/parcels/storefront-5th-st.jpg
+
+- id: fifth-hill-corner
+  footprint: "485564840277"
+  name: 5th & Hill Corner
+  address: 5th St & Hill St, NE corner
+  owner: Arcade Five Holdings LLC
+  leased_by: Unleased
+  phone: (213) 555-0127
+  updated: September 2026
+  status: popup
+  size: Medium
+  built: 1924
+  vacancy: 3 years
+  history:
+    - [2008, Shoe repair]
+    - [2015, Phone store]
+    - [2023, Vacant]
+  character: A corner storefront with original terrazzo floors and deep display windows, steps from the Metro entrance.
+  history_image: ""
+  eligibility:
+    - Permitted for retail, café on the side
+    - No active liens
+  incentives:
+    - Eligible for community grants
+    - Rent abatement for pop-ups (first 90 days)
+  photo: assets/images/3_programs/empty-storefront.jpg
+
+- id: jewelry-center
+  footprint: "485178839776"
+  name: International Jewelry Center
+  address: 550 S Hill St
+  owner: Mock owner — to be confirmed
+  leased_by: Multiple tenants
+  phone: (213) 555-0102
+  updated: August 2026
+  status: active
+  size: Large
+  built: 1981
+  vacancy: Occupied
+  history:
+    - [1981, Jewelry mart]
+    - [2026, Jewelry mart]
+  character: A landmark of the Jewelry District whose ground floor already brings daily foot traffic to the Hill Street edge of the park.
+  history_image: ""
+  eligibility:
+    - Fully leased ground floor
+  incentives:
+    - Partner for shared events programming
+  photo: ""
+
+- id: hill-sixth-corner
+  footprint: "485002839594"
+  name: Hill & 6th Corner
+  address: 6th St & Hill St, SE corner
+  owner: Sixth Street Properties
+  leased_by: Unleased
+  phone: (213) 555-0119
+  updated: November 2026
+  status: popup
+  size: Small
+  built: 1930
+  vacancy: 2 years
+  history:
+    - [2014, Sandwich shop]
+    - [2020, Florist]
+    - [2024, Vacant]
+  character: Permitted as a café that can sell food and beverages — a quick win for a pop-up opening.
+  history_image: ""
+  eligibility:
+    - Permitted as a café (food and beverages)
+    - No active liens
+  incentives:
+    - Eligible for community grants
+    - Starter kit (furniture + signage) available
+  photo: ""
+
+- id: sixth-hill-cafe
+  footprint: "484853839630"
+  name: 6th Street Café Space
+  address: 6th St & Hill St, SW corner
+  owner: Gallery Row Holdings
+  leased_by: Unleased
+  phone: (213) 555-0150
+  updated: October 2026
+  status: soon
+  size: Small
+  built: 1925
+  vacancy: 3 years
+  history:
+    - [2011, Bakery]
+    - [2018, Café]
+    - [2023, Vacant]
+  character: A former bakery with its counter still in place. A pop-up café is scheduled to open here in spring 2027.
+  history_image: ""
+  eligibility:
+    - Permitted as a restaurant (core + shell)
+  incentives:
+    - City permitting facilitation
+    - Vacant to Vibrant target zone
+  photo: ""
+
+- id: former-bank
+  footprint: "484814839771"
+  name: Former Bank Building
+  address: W 6th St, between Olive & Hill
+  owner: Mock owner — to be confirmed
+  leased_by: Unleased
+  phone: (213) 555-0174
+  updated: September 2026
+  status: vacant
+  size: Large
+  built: 1922
+  vacancy: 6 years
+  history:
+    - [2005, Bank branch]
+    - [2014, Notary & check cashing]
+    - [2020, Vacant]
+  character: A double-height former banking hall permitted for retail — ideal for coworking, exhibitions or a public forum.
+  history_image: assets/images/1_home/history/victory-house-1941.jpg
+  eligibility:
+    - Permitted for retail, former bank/notary
+    - Seismic retrofit complete
+  incentives:
+    - Eligible for community grants
+    - City permitting facilitation
+    - Vacant to Vibrant target zone
+  photo: ""
+
+- id: olive-sixth-gallery
+  footprint: "484669839800"
+  name: Olive & 6th Gallery Space
+  address: 6th St & Olive St, SE corner
+  owner: Sixth & Olive LLC
+  leased_by: Unleased
+  phone: (213) 555-0136
+  updated: October 2026
+  status: popup
+  size: Medium
+  built: 1929
+  vacancy: 2 years
+  history:
+    - [2013, Travel agency]
+    - [2019, Art gallery]
+    - [2024, Vacant]
+  character: Permitted as an art gallery / sales space, with large windows on two sides of the corner.
+  history_image: ""
+  eligibility:
+    - Permitted as an art gallery / sales space
+  incentives:
+    - Eligible for community grants
+  photo: ""
+
+- id: biltmore-olive
+  footprint: "484830840428"
+  name: Biltmore Hotel — Olive St frontage
+  address: Olive St, west side
+  owner: Mock owner — to be confirmed
+  leased_by: Hotel retail bays
+  phone: (213) 555-0110
+  updated: July 2026
+  status: active
+  size: Large
+  built: 1923
+  vacancy: Occupied
+  history:
+    - [1923, Hotel retail]
+    - [2026, Hotel retail]
+  character: The historic hotel's Olive Street face looks directly onto the park — a natural partner for events and visitor programs.
+  history_image: assets/images/1_home/history/fair-1942.jpg
+  eligibility:
+    - Active hotel use
+  incentives:
+    - Partner for shared events programming
+  photo: assets/images/1_home/hero-pershing-square.jpg
+
+- id: pacific-mutual
+  footprint: "484539840236"
+  name: Pacific Mutual Building
+  address: 523 W 6th St
+  owner: Mock owner — to be confirmed
+  leased_by: Unleased (ground floor)
+  phone: (213) 555-0198
+  updated: November 2026
+  status: soon
+  size: Large
+  built: 1908
+  vacancy: 1 year
+  history:
+    - [2010, Restaurant]
+    - [2019, Restaurant]
+    - [2025, Vacant]
+  character: Permitted as a restaurant (core + shell). A winter "Meet me at Pershing" café and warming station is planned for this corner.
+  history_image: ""
+  eligibility:
+    - Permitted as a restaurant (core + shell)
+    - Ongoing permit process for food and alcohol service
+  incentives:
+    - City permitting facilitation
+    - Eligible for community grants
+  photo: ""

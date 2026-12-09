@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GroundUp — Restoring a heart to Downtown LA</title>
+  <meta name="description" content="GroundUp brings energy and life to Pershing Square / Biddy Mason Park through vacant space activation and citizen participation.">
+  <link rel="icon" href="assets/images/0_shared/logo.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+  <div id="site-header" data-include="header"></div>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="home-hero">
+      <span class="deco deco-sun" data-icon="extra/dot" aria-hidden="true"></span>
+      <span class="deco deco-squiggle" data-icon="extra/squiggle" aria-hidden="true"></span>
+      <div class="container wrap">
+        <div>
+          <h1>Restoring A Heart To Downtown LA</h1>
+          <div class="lead">
+            <p>Bringing back Pershing Square/Biddy Mason Park starts with the ground floor.</p>
+            <p>With people like you, we can make it happen together.</p>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="assets/images/1_home/hero-pershing-square.jpg" alt="Pershing Square with its orange planters, trees and downtown towers behind" width="1200" height="716">
+          <span class="deco deco-rainbow" data-icon="main/rainbow" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= THREE CTA CARDS ================= -->
+    <div class="container">
+      <div class="cta-cards">
+        <a class="cta-card reveal" href="programs.html">
+          <h3>Check out our programs <svg data-arrow></svg></h3>
+          <p>We're providing funding and hands-on support for ground floor activations.</p>
+          <div class="icon-combo" aria-hidden="true">
+            <span data-icon="main/arch-nested" style="color:var(--sunset-deep);width:56px;height:72px;left:0;top:26px"></span>
+            <span data-icon="extra/dot" style="color:var(--sky-tint-2);width:52px;height:52px;left:36px;top:0"></span>
+          </div>
+        </a>
+        <a class="cta-card reveal" href="get-involved.html?tab=interest">
+          <h3>Join the coalition <svg data-arrow></svg></h3>
+          <p>Our work centers diverse small businesses and supports a brighter future for the park.</p>
+          <div class="icon-combo" aria-hidden="true">
+            <span style="position:absolute;left:0;top:0;width:40px;height:40px;background:var(--sunset-tint)"></span>
+            <span data-icon="main/circles" style="color:var(--ink-2);width:50px;height:50px;left:14px;top:20px"></span>
+          </div>
+        </a>
+        <a class="cta-card reveal" href="get-involved.html?form=host">
+          <h3>Host a tenant <svg data-arrow></svg></h3>
+          <p>Have an open space available to use? Consider hosting a tenant</p>
+          <div class="icon-combo" aria-hidden="true">
+            <span data-icon="extra/clover" style="color:var(--ink);width:54px;height:54px;left:0;top:0"></span>
+            <span data-icon="main/arch-lines" style="color:var(--sky-tint-2);width:50px;height:58px;left:32px;top:24px"></span>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- ================= OUR GOAL ================= -->
+    <section class="section home-goal" style="margin-top:-120px;padding-top:180px">
+      <div class="container">
+        <p class="eyebrow">Our goal</p>
+        <h2>A Park For The People</h2>
+        <div class="goal-grid">
+          <div class="framed-photo reveal">
+            <img src="assets/images/1_home/mission-mural-painting.jpg" alt="Volunteers painting a bright red wall beside a downtown residential tower" width="640" height="960" loading="lazy">
+          </div>
+          <dl class="goal-list reveal">
+            <dt>Mission</dt>
+            <dd>Bring energy and life to the Pershing Square/Biddy Mason Park area through vacant space activation and citizen participation</dd>
+            <dt>Vision</dt>
+            <dd>A civic commons in the Center of Los Angeles, restoring a Central Park to residents and visitors to Downtown</dd>
+            <dt>Our approach</dt>
+            <dd>Match business efforts with parks programming to bring energy and commerce to the Square</dd>
+          </dl>
+        </div>
+        <p class="center" style="margin-top:48px"><a class="btn" href="about.html">About Us <svg data-arrow></svg></a></p>
+      </div>
+    </section>
+
+    <!-- ================= LATEST NEWS (filled from content/blog/posts.yml) ================= -->
+    <section class="section news">
+      <div class="container">
+        <p class="eyebrow">Latest News</p>
+        <h2>What we're up to</h2>
+        <div class="news-track" id="news-track">
+          <!-- cards are added by js/home.js -->
+          <a class="news-more" href="blog.html">
+            <span class="circle"><svg data-arrow></svg></span>
+            <span>Read more on<br>our blog</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SHARE YOUR VISION (pills + photos from content/vision.yml) ================= -->
+    <section class="section vision" id="vision">
+      <span class="deco deco-circles" data-icon="main/circles" aria-hidden="true"></span>
+      <span class="deco deco-squares" data-icon="main/squares" aria-hidden="true"></span>
+      <div class="container">
+        <h2 id="vision-heading">Share your vision</h2>
+        <p id="vision-prompt" style="font-size:.95rem">What does a Central Park for Los Angeles mean to you?</p>
+        <div class="pill-row" id="vision-pills" data-multi-select aria-label="Pick what the park means to you"></div>
+      </div>
+      <div class="carousel" id="vision-carousel" aria-roledescription="carousel">
+        <div class="carousel-track" id="vision-track"></div>
+        <div class="carousel-nav">
+          <button type="button" data-dir="-1" aria-label="Previous photo"><svg data-arrow="left" class="arrow"></svg></button>
+          <button type="button" data-dir="1" aria-label="Next photo"><svg data-arrow class="arrow"></svg></button>
+        </div>
+      </div>
+      <!-- "You picked … / Submit" bar: sticks to the bottom of the window while this
+           section is on screen, then settles here. Submit shows a short thank-you. -->
+      <div class="vision-submit" id="vision-submit-box">
+        <p class="picked" id="vision-picked" aria-live="polite"></p>
+        <button class="btn" type="button" id="vision-submit">Submit <svg data-arrow></svg></button>
+      </div>
+
+      <div class="container">
+        <!-- Join us in-person card (date/time come from content/events.yml → featured_session) -->
+        <a class="session-card reveal" href="#" data-session-card data-rsvp="">
+          <span class="deco deco-a" data-icon="extra/donut" aria-hidden="true"></span>
+          <span class="deco deco-b" data-icon="extra/flower-5" aria-hidden="true"></span>
+          <h3>Join us in-person <svg data-arrow></svg></h3>
+          <p data-f="text">Be a part of the next community participation session to bring your collective vision to life.</p>
+          <p class="when" data-f="when">Jan 10 •<br>Pershing / Biddy Mason Square, DTLA</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= PARTNERS ================= -->
+    <section class="section section--tight bg-cream-2">
+      <div class="container">
+        <h3 style="font-size:1.75rem;margin-bottom:.2em">Our Partners</h3>
+        <p style="max-width:34em">We work alongside small businesses, community organizations, city leaders, and local supporters to build community-rooted solutions, together.</p>
+        <!-- On phones these logos scroll by as a carousel (with a pause button) -->
+        <div class="partners-wrap" id="partners">
+          <button type="button" class="partners-pause" id="partners-pause" aria-pressed="false" aria-label="Pause the logo carousel"><span class="ic-pause" aria-hidden="true"></span></button>
+          <div class="partners">
+            <img src="assets/images/1_home/partners/cca.png" alt="Central City Association of Los Angeles" loading="lazy">
+            <img src="assets/images/1_home/partners/dtla-alliance.png" alt="DTLA Alliance" loading="lazy">
+            <img src="assets/images/1_home/partners/la-parks-foundation.png" alt="Los Angeles Parks Foundation" loading="lazy">
+            <img src="assets/images/1_home/partners/la-rec-parks.png" alt="LA Recreation & Parks" loading="lazy">
+            <img src="assets/images/1_home/partners/metro.png" alt="Metro" loading="lazy">
+          </div>
+        </div>
+        <p class="small">All partnerships are speculative for the purposes of this project</p>
+      </div>
+    </section>
+
+    <div data-include="newsletter"></div>
+  </main>
+
+  <div data-include="footer"></div>
+
+  <script src="js/vendor/js-yaml.umd.min.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

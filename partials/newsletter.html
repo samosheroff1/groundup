@@ -1,0 +1,36 @@
+<!-- =========================================================
+     NEWSLETTER SIGN-UP — appears near the bottom of most pages.
+     It is a mock form: nothing is sent anywhere.
+     ========================================================= -->
+<section class="section newsletter" id="newsletter">
+  <span class="deco deco-arch icon" data-icon="main/arch-lines" aria-hidden="true"></span>
+  <div class="container newsletter-inner">
+    <div class="newsletter-head"><h2>Stay in touch</h2></div>
+    <form class="newsletter-form" data-mock-form data-success-title="You're on the list!" data-success-text="Thanks for signing up. (This is a demo — no data was sent.)" novalidate>
+      <p class="intro">Together, we can create a thriving future for our city.<br>Sign up to receive news and updates.</p>
+      <div class="form-grid">
+        <div class="span-3"><label class="visually-hidden" for="nl-first">First name</label><input class="field" id="nl-first" name="first" placeholder="First Name" autocomplete="given-name" required></div>
+        <div class="span-3"><label class="visually-hidden" for="nl-last">Last name</label><input class="field" id="nl-last" name="last" placeholder="Last Name" autocomplete="family-name"></div>
+        <div class="span-4"><label class="visually-hidden" for="nl-email">Email</label><input class="field" id="nl-email" type="email" name="email" placeholder="Email" autocomplete="email" required></div>
+        <div class="span-2"><label class="visually-hidden" for="nl-zip">Zip</label><input class="field" id="nl-zip" name="zip" placeholder="Zip" inputmode="numeric" autocomplete="postal-code" maxlength="10"></div>
+        <fieldset class="choice-box">
+          <legend>Select one that fits you best</legend>
+          <div class="pill-row" data-single-select>
+            <button type="button" class="pill pill--sun" aria-pressed="false">Small Business Owner</button>
+            <button type="button" class="pill pill--sun" aria-pressed="false">Resident</button>
+            <button type="button" class="pill pill--sun" aria-pressed="false">Donor</button>
+            <button type="button" class="pill pill--sun" aria-pressed="false">City Official</button>
+            <button type="button" class="pill pill--sun" aria-pressed="false">Admirer</button>
+          </div>
+        </fieldset>
+        <div class="newsletter-actions">
+          <button class="btn" type="submit">Submit <svg class="arrow" data-arrow></svg></button>
+          <div>
+            <p class="fine">By subscribing you consent to our <a href="#">Privacy Policy</a> and agree to receive updates.</p>
+            <p class="demo-note">This sign-up is for demonstration purposes only. Nothing you enter is sent or stored.</p>
+          </div>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>

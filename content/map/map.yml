@@ -1,0 +1,17 @@
+# =====================================================================
+#  PARCEL VIEWER MAP SETTINGS
+#  mapbox_token: your PUBLIC Mapbox token (starts with pk.). Public tokens
+#     are meant to live in web pages. Once the site is on GitHub, add your
+#     site's address under "URL restrictions" for this token at
+#     account.mapbox.com so nobody else can use it.
+#  style:  any Mapbox style URL (light-v11 is quiet and readable).
+#  If the token or the internet connection fails, the map still works:
+#  it falls back to a plain background with the building footprints.
+# =====================================================================
+mapbox_token: pk.eyJ1Ijoic2Ftb3NoZXJvZmYiLCJhIjoiY214ZmhtOXIxMDZoMjMwb2RjbTVzY213YyJ9.qxBpepynBzg0QNGbWAOwOQ
+style: mapbox://styles/mapbox/light-v11
+
+# Starting view (Pershing Square)
+center: [-118.25297, 34.04843]
+plan_view:  { zoom: 16.5, pitch: 0,  bearing: 0 }
+model_view: { zoom: 16.3, pitch: 60, bearing: -28 }

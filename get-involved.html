@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get Involved — GroundUp</title>
+  <meta name="description" content="Browse storefronts around Pershing Square, adopt a storefront, host a tenant, or share your vision for the park.">
+  <link rel="icon" href="assets/images/0_shared/logo.png">
+  <link rel="stylesheet" href="js/vendor/mapbox-gl.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="get-involved">
+  <div id="site-header" data-include="header"></div>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="page-hero gi-hero">
+      <div class="container">
+        <p class="kicker-row"></p>
+        <h1>Get Involved</h1>
+        <p class="lead">Help make Pershing Square a community destination for all of downtown.</p>
+      </div>
+      <div class="hero-icon icon-combo" aria-hidden="true" style="width:120px;height:130px">
+        <span data-icon="extra/sparkle" style="color:var(--sky-tint-2);width:90px;height:90px;left:0;top:0"></span>
+        <span data-icon="main/arch-nested" style="color:var(--ink);width:72px;height:96px;left:30px;top:30px"></span>
+      </div>
+    </section>
+
+    <!-- ================= TABS ================= -->
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" id="tab-viewer" aria-controls="panel-viewer" aria-selected="true">Parcel viewer</button>
+      <button class="tab" role="tab" id="tab-interest" aria-controls="panel-interest" aria-selected="false">Submit your interest</button>
+    </div>
+
+    <!-- =========================================================
+         TAB 1 — PARCEL VIEWER  (data: content/parcels.yml)
+         ========================================================= -->
+    <section class="panel" id="panel-viewer" role="tabpanel" aria-labelledby="tab-viewer">
+      <div class="viewer-head">
+        <div>
+          <h2>GroundUp Downtown Parcel Viewer</h2>
+          <p>Use the map to learn more about the buildings Downtown and see opportunities to get involved.</p>
+          <p class="map-instruction" id="map-instruction"><span class="dot" aria-hidden="true"></span> Tap a coloured storefront to see more information.</p>
+        </div>
+        <div class="filter-chips" id="filter-chips" aria-label="Filter storefronts">
+          <button class="chip" data-filter="all" aria-pressed="true">All</button>
+          <button class="chip" data-filter="vacant" aria-pressed="false"><span class="sw" style="background:var(--sunset)"></span>Vacant</button>
+          <button class="chip" data-filter="popup" aria-pressed="false"><span class="sw" style="background:#5bb4e0"></span>Pop-up ready</button>
+          <button class="chip" data-filter="soon" aria-pressed="false"><span class="sw" style="background:#9b74db"></span>Underway</button>
+          <button class="chip" data-filter="active" aria-pressed="false"><span class="sw" style="background:#39c4a5"></span>Active</button>
+        </div>
+      </div>
+
+      <div class="viewer" id="viewer">
+        <div class="map-wrap" id="map-wrap">
+          <div id="map" role="region" aria-label="Map of the blocks around Pershing Square"></div>
+          <div class="mode-toggle" id="mode-toggle" role="group" aria-label="Map view">
+            <button type="button" data-mode="plan" aria-pressed="true">Plan</button>
+            <button type="button" data-mode="3d" aria-pressed="false">3D</button>
+          </div>
+          <div class="map-controls">
+            <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+            <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
+            <button type="button" data-zoom="reset" aria-label="Re-center map"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></button>
+            <button type="button" id="map-full" aria-label="Expand map to full screen"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg></button>
+          </div>
+          <div class="map-legend" aria-hidden="true">
+            <div><i style="background:var(--sunset)"></i>Vacant retail</div>
+            <div><i style="background:#5bb4e0"></i>Pop-up ready</div>
+            <div><i style="background:#9b74db"></i>Activation underway</div>
+            <div><i style="background:#39c4a5"></i>Active</div>
+          </div>
+          <div class="map-hint" id="map-hint">Tap a highlighted storefront</div>
+          <div class="map-tip" id="map-tip"></div>
+        </div>
+        <aside class="parcel-panel" id="parcel-panel" aria-live="polite" aria-label="Storefront details">
+          <span class="sheet-handle" aria-hidden="true"></span>
+          <button class="sheet-close" id="sheet-close" aria-label="Close details">✕</button>
+          <div class="panel-scroll" id="panel-scroll"></div>
+          <div class="panel-footer">
+            <button class="btn btn--dark" id="adopt-btn">Adopt this storefront</button>
+            <button class="share" id="share-btn" aria-label="Copy a link to this storefront"><svg viewBox="0 0 24 24"><path d="M12 15V3M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button>
+          </div>
+        </aside>
+      </div>
+      <div class="sheet-backdrop" id="sheet-backdrop"></div>
+    </section>
+
+    <!-- =========================================================
+         TAB 2 — SUBMIT YOUR INTEREST
+         ========================================================= -->
+    <section class="panel interest" id="panel-interest" role="tabpanel" aria-labelledby="tab-interest" hidden>
+      <div class="container">
+
+        <!-- ---------- Form picker ---------- -->
+        <div class="form-picker" id="form-picker">
+          <h2>How would you like to take part?</h2>
+          <p class="lead">Choose a form below. It only takes a few minutes.</p>
+          <div class="picker-grid">
+            <a class="picker-card" href="get-involved.html?form=adopt" data-open-form="adopt">
+              <span class="tag">For tenants &amp; entrepreneurs</span>
+              <span class="inner">
+                <h3>Adopt a storefront <svg data-arrow></svg></h3>
+                <p>Bring a pop-up, gallery, café or community use into one of the empty spaces around the Square.</p>
+                <span class="icon-combo" aria-hidden="true">
+                  <span data-icon="main/arch-nested" style="color:var(--sunset-deep);width:62px;height:80px;left:8px;top:20px"></span>
+                  <span data-icon="extra/dot" style="color:var(--sky-tint-2);width:52px;height:52px;left:52px;top:0"></span>
+                </span>
+              </span>
+            </a>
+            <a class="picker-card" href="get-involved.html?form=host" data-open-form="host">
+              <span class="tag">For landlords &amp; owners</span>
+              <span class="inner">
+                <h3>Host a tenant <svg data-arrow></svg></h3>
+                <p>Have an open space available to use? Tell us about it and we'll match you with local businesses.</p>
+                <span class="icon-combo" aria-hidden="true">
+                  <span data-icon="extra/clover" style="color:var(--ink);width:58px;height:58px;left:8px;top:0"></span>
+                  <span data-icon="main/arch-lines" style="color:var(--sky-tint-2);width:54px;height:64px;left:46px;top:26px"></span>
+                </span>
+              </span>
+            </a>
+            <a class="picker-card" href="get-involved.html?form=vision" data-open-form="vision">
+              <span class="tag">For everyone</span>
+              <span class="inner">
+                <h3>Share your vision <svg data-arrow></svg></h3>
+                <p>Sketch and describe what you'd love to see in Pershing Square / Biddy Mason Park.</p>
+                <span class="icon-combo" aria-hidden="true">
+                  <span class="sq" style="position:absolute;left:12px;top:0;width:44px;height:44px;background:var(--sunset-tint)"></span>
+                  <span data-icon="main/circles" style="color:var(--ink-2);width:58px;height:58px;left:30px;top:24px"></span>
+                </span>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <!-- ---------- Single form view ---------- -->
+        <div class="form-view" id="form-view" hidden>
+          <div class="back-row">
+            <button class="back-btn" id="back-to-forms"><svg data-arrow="left"></svg> See all forms</button>
+            <button class="back-btn" id="back-to-map" hidden><svg data-arrow="left"></svg> <span>Back to parcel viewer</span></button>
+          </div>
+
+          <!-- ===== Form: ADOPT A STOREFRONT ===== -->
+          <div data-form="adopt" hidden>
+            <p class="kicker">For tenants &amp; entrepreneurs</p>
+            <h2>Adopt a storefront</h2>
+            <p>Tell us about your idea and which space you have your eye on. We'll follow up within a week.</p>
+            <form class="form-card" data-mock-form data-success-title="Storefront request received!" data-success-text="Thanks — our storefront team would be in touch within a week. (Demo only — nothing was sent.)" novalidate>
+              <div class="form-grid">
+                <div>
+                  <label class="label" for="adopt-parcel">Which storefront?</label>
+                  <select class="field" id="adopt-parcel" name="parcel"></select>
+                </div>
+                <div id="adopt-preview"></div>
+                <div class="span-3"><label class="label" for="a-name">Your name</label><input class="field" id="a-name" name="name" autocomplete="name" required></div>
+                <div class="span-3"><label class="label" for="a-email">Email</label><input class="field" id="a-email" type="email" name="email" autocomplete="email" required></div>
+                <div class="span-3"><label class="label" for="a-org">Business or organization</label><input class="field" id="a-org" name="org"></div>
+                <div class="span-3"><label class="label" for="a-phone">Phone (optional)</label><input class="field" id="a-phone" type="tel" name="phone" autocomplete="tel"></div>
+                <fieldset class="choice-box">
+                  <legend>What kind of use? <span class="muted small">(pick any)</span></legend>
+                  <div class="pill-row" data-multi-select>
+                    <button type="button" class="pill pill--sun" aria-pressed="false">Food &amp; drink</button>
+                    <button type="button" class="pill pill--sun" aria-pressed="false">Retail</button>
+                    <button type="button" class="pill pill--sun" aria-pressed="false">Art &amp; culture</button>
+                    <button type="button" class="pill pill--sun" aria-pressed="false">Community space</button>
+                    <button type="button" class="pill pill--sun" aria-pressed="false">Coworking</button>
+                    <button type="button" class="pill pill--sun" aria-pressed="false">Wellness</button>
+                  </div>
+                </fieldset>
+                <div class="span-3"><label class="label" for="a-length">How long?</label>
+                  <select class="field" id="a-length" name="length">
+                    <option>2–4 week pop-up</option><option>1–3 month residency</option><option>6+ months</option><option>Not sure yet</option>
+                  </select></div>
+                <div class="span-3"><label class="label" for="a-start">Ideal start</label><input class="field" id="a-start" type="month" name="start"></div>
+                <div><label class="label" for="a-idea">Tell us about your idea</label><textarea class="field" id="a-idea" name="idea" placeholder="What would people find inside? Who is it for?" required></textarea></div>
+                <div class="form-actions"><button class="btn btn--sun" type="submit">Submit request <svg data-arrow></svg></button><span class="fine">Demo form — nothing is sent.</span></div>
+              </div>
+            </form>
+          </div>
+
+          <!-- ===== Form: HOST A TENANT ===== -->
+          <div data-form="host" hidden>
+            <p class="kicker">For landlords &amp; owners</p>
+            <h2>Host a tenant</h2>
+            <p>Have an open space available to use? Share a few details and we'll help you find the right local business.</p>
+            <form class="form-card" data-mock-form data-success-title="Thanks for offering your space!" data-success-text="We'd review your space and reach out with possible tenant matches. (Demo only — nothing was sent.)" novalidate>
+              <div class="form-grid">
+                <div class="span-4"><label class="label" for="h-address">Property address</label><input class="field" id="h-address" name="address" placeholder="e.g. 500 S Hill St" required></div>
+                <div class="span-2"><label class="label" for="h-size">Space size</label>
+                  <select class="field" id="h-size" name="size"><option>Under 500 sq ft</option><option>500–1,500 sq ft</option><option>1,500–3,000 sq ft</option><option>3,000+ sq ft</option></select></div>
+                <div class="span-3"><label class="label" for="h-name">Your name</label><input class="field" id="h-name" name="name" autocomplete="name" required></div>
+                <div class="span-3"><label class="label" for="h-email">Email</label><input class="field" id="h-email" type="email" name="email" autocomplete="email" required></div>
+                <fieldset class="choice-box">
+                  <legend>Currently permitted for <span class="muted small">(pick any)</span></legend>
+                  <div class="pill-row" data-multi-select>
+                    <button type="button" class="pill pill--sun" aria-pressed="false">Retail</button>
+                    <button type="button" class="pill pill--sun" aria-pressed="false">Restaurant</button>
+                    <button type="button" class="pill pill--sun" aria-pressed="false">Café</button>
+                    <button type="button" class="pill pill--sun" aria-pressed="false">Gallery</button>
+                    <button type="button" class="pill pill--sun" aria-pressed="false">Office</button>
+                    <button type="button" class="pill pill--sun" aria-pressed="false">Not sure</button>
+                  </div>
+                </fieldset>
+                <fieldset class="choice-box">
+                  <legend>Open to hosting</legend>
+                  <div class="pill-row" data-multi-select>
+                    <button type="button" class="pill pill--sun" aria-pressed="false">Pop-up shops</button>
+                    <button type="button" class="pill pill--sun" aria-pressed="false">Food vendors</button>
+                    <button type="button" class="pill pill--sun" aria-pressed="false">Art &amp; exhibitions</button>
+                    <button type="button" class="pill pill--sun" aria-pressed="false">Community uses</button>
+                    <button type="button" class="pill pill--sun" aria-pressed="false">Coworking</button>
+                  </div>
+                </fieldset>
+                <div class="span-3"><label class="label" for="h-from">Available from</label><input class="field" id="h-from" type="date" name="from"></div>
+                <div class="span-3"><label class="label" for="h-phone">Phone (optional)</label><input class="field" id="h-phone" type="tel" name="phone" autocomplete="tel"></div>
+                <div><label class="label" for="h-notes">Anything else we should know?</label><textarea class="field" id="h-notes" name="notes" placeholder="Condition of the space, preferred lease terms, access…"></textarea></div>
+                <div class="form-actions"><button class="btn btn--sun" type="submit">Offer my space <svg data-arrow></svg></button><span class="fine">Demo form — nothing is sent.</span></div>
+              </div>
+            </form>
+          </div>
+
+          <!-- ===== Form: SHARE YOUR VISION ===== -->
+          <div data-form="vision" hidden>
+            <p class="kicker">For everyone</p>
+            <h2>Share your vision</h2>
+            <p>What does a Central Park for Los Angeles mean to you? Sketch it on the plan, pick a few themes and tell us more.</p>
+            <form class="form-card" data-mock-form data-success-title="Thanks for sharing your vision!" data-success-text="Ideas like yours would be shared at the next community participation session. (Demo only — nothing was sent.)" novalidate>
+              <div class="form-grid">
+                <div>
+                  <p class="label">Sketch your idea on the Square</p>
+                  <div class="sketch" id="sketch">
+                    <div class="sketch-tools" role="toolbar" aria-label="Drawing tools">
+                      <button type="button" class="tool" data-tool="pen" data-color="#003952" aria-pressed="true" title="Ink"><span class="sw" style="background:#003952"></span></button>
+                      <button type="button" class="tool" data-tool="pen" data-color="#1EA8E5" aria-pressed="false" title="Sky (water)"><span class="sw" style="background:#1EA8E5"></span></button>
+                      <button type="button" class="tool" data-tool="pen" data-color="#22b573" aria-pressed="false" title="Green (planting)"><span class="sw" style="background:#22b573"></span></button>
+                      <button type="button" class="tool" data-tool="pen" data-color="#FDB927" aria-pressed="false" title="Sunset (activity)"><span class="sw" style="background:#FDB927"></span></button>
+                      <span class="sep"></span>
+                      <button type="button" class="tool" data-tool="stamp" data-stamp="extra/flower" data-color="#22b573" aria-pressed="false" title="Stamp: tree / planting"><span data-icon="extra/flower" style="color:#22b573"></span></button>
+                      <button type="button" class="tool" data-tool="stamp" data-stamp="main/rainbow" data-color="#1EA8E5" aria-pressed="false" title="Stamp: shade structure"><span data-icon="main/rainbow" style="color:#1EA8E5"></span></button>
+                      <button type="button" class="tool" data-tool="stamp" data-stamp="main/squares" data-color="#e08a00" aria-pressed="false" title="Stamp: stage / pavilion"><span data-icon="main/squares" style="color:#e08a00"></span></button>
+                      <button type="button" class="tool" data-tool="stamp" data-stamp="extra/heart" data-color="#e5484d" aria-pressed="false" title="Stamp: favorite spot"><span data-icon="extra/heart" style="color:#e5484d"></span></button>
+                      <span class="sep"></span>
+                      <button type="button" class="tool" data-action="undo" title="Undo">↶ Undo</button>
+                      <button type="button" class="tool" data-action="clear" title="Clear">Clear</button>
+                    </div>
+                    <div class="sketch-stage" id="sketch-stage">
+                      <!-- simplified plan of the Square (decorative) -->
+                      <svg class="plan" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true">
+                        <rect width="400" height="300" fill="#eef1f3"/>
+                        <rect x="34" y="30" width="332" height="240" rx="6" fill="#f6faf5" stroke="#c9d6cf"/>
+                        <path d="M34 150h332M200 30v240" stroke="#e3e9e5" stroke-width="10"/>
+                        <circle cx="140" cy="108" r="40" fill="#e6ecef" stroke="#c9d6cf"/>
+                        <rect x="222" y="150" width="18" height="34" fill="#d8d0ec"/>
+                        <rect x="250" y="70" width="90" height="56" rx="4" fill="#e7f2e4"/>
+                        <rect x="60" y="190" width="110" height="56" rx="4" fill="#e7f2e4"/>
+                        <g fill="#cfe5cb"><circle cx="70" cy="60" r="7"/><circle cx="92" cy="58" r="6"/><circle cx="330" cy="230" r="7"/><circle cx="310" cy="244" r="6"/><circle cx="350" cy="210" r="6"/><circle cx="280" cy="210" r="7"/></g>
+                        <g font-family="DM Sans, sans-serif" font-size="11" fill="#8b98a3" letter-spacing="1.5">
+                          <text x="200" y="20" text-anchor="middle">5TH ST</text>
+                          <text x="200" y="290" text-anchor="middle">6TH ST</text>
+                          <text x="18" y="150" text-anchor="middle" transform="rotate(-90 18 150)">OLIVE ST</text>
+                          <text x="382" y="150" text-anchor="middle" transform="rotate(90 382 150)">HILL ST</text>
+                        </g>
+                      </svg>
+                      <canvas id="sketch-canvas" aria-label="Drawing area"></canvas>
+                    </div>
+                    <div class="sketch-note"><span>Draw with your finger or mouse. Pick a stamp, then tap to place it.</span><span id="sketch-count">0 marks</span></div>
+                  </div>
+                </div>
+                <fieldset class="choice-box">
+                  <legend>Themes <span class="muted small">(pick any)</span></legend>
+                  <div class="pill-row idea-tags" id="vision-tags" data-multi-select></div>
+                </fieldset>
+                <div><label class="label" for="v-idea">Describe your idea</label><textarea class="field" id="v-idea" name="idea" placeholder="e.g. A shaded reading garden along Olive Street with a weekend book market" required></textarea></div>
+                <div class="span-2"><label class="label" for="v-name">Name (optional)</label><input class="field" id="v-name" name="name" autocomplete="name"></div>
+                <div class="span-2"><label class="label" for="v-email">Email (optional)</label><input class="field" id="v-email" type="email" name="email" autocomplete="email"></div>
+                <div class="span-2"><label class="label" for="v-zip">Zip</label><input class="field" id="v-zip" name="zip" inputmode="numeric" autocomplete="postal-code"></div>
+                <div class="form-actions"><button class="btn btn--sun" type="submit">Share my vision <svg data-arrow></svg></button><span class="fine">Demo form — nothing is sent.</span></div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div data-include="newsletter"></div>
+  </main>
+
+  <div data-include="footer"></div>
+
+  <script src="js/vendor/js-yaml.umd.min.js"></script>
+  <script src="js/vendor/mapbox-gl.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/get-involved.js"></script>
+</body>
+</html>

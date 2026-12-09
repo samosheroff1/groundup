@@ -1,0 +1,36 @@
+# =====================================================================
+#  BLOG POST LIST — newest first.
+#  The first 3 also appear on the Home page under "What we're up to".
+#  Each post's full text lives in content/blog/<slug>.md
+#  To add a post: copy one block below, give it a new slug, and create
+#  a matching .md file. Images live in assets/images/4_blog/
+# =====================================================================
+- slug: welcome-space-title-guarantee
+  title: A new Welcome Space in the Title Guarantee Building
+  date: 2026-11-18
+  image: assets/images/4_blog/title-guarantee-building.jpg
+  excerpt: As part of our vacant storefronts initiative, we've brought a community space into the Title Guarantee Building.
+
+- slug: temporary-uses-ab-1679
+  title: "All about temporary uses: what AB 1679 means for small businesses"
+  date: 2026-10-22
+  image: assets/images/4_blog/ab-1679.jpg
+  excerpt: How new legislation is shaping permitting pathways for the spaces around Pershing Square, making it faster to bring new programming to empty storefronts.
+
+- slug: legislation-small-businesses
+  title: Supporting legislation to pave the way for new small businesses
+  date: 2026-10-20
+  image: assets/images/4_blog/small-business-vendor.jpg
+  excerpt: Alongside a coalition of small business owners, we're lobbying to make it easier to start a business in Downtown.
+
+- slug: first-community-workshop
+  title: What we heard at our first community workshop
+  date: 2026-09-28
+  image: assets/images/3_programs/community-workshop.jpg
+  excerpt: Shade, seating, and a reason to linger — notes from an afternoon of sketching the future of the Square with neighbors.
+
+- slug: why-pershing-square
+  title: "Why Pershing Square? A century of the city's living room"
+  date: 2026-09-02
+  image: assets/images/1_home/history/fair-1942.jpg
+  excerpt: From banana palms to parking garages, the Square has always mirrored how Los Angeles sees itself. Here's why we're starting here.

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog — GroundUp</title>
+  <meta name="description" content="Latest news from GroundUp and Pershing Square / Biddy Mason Park.">
+  <link rel="icon" href="assets/images/0_shared/logo.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="blog">
+  <div id="site-header" data-include="header"></div>
+
+  <main class="bg-cream-2">
+    <!-- The list of posts comes from content/blog/posts.yml -->
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker-row">Latest News</p>
+        <h1>What we're up to</h1>
+        <p class="lead">Stories and updates from GroundUp and the Square.</p>
+      </div>
+      <div class="hero-icon icon-combo" aria-hidden="true" style="width:120px;height:130px">
+        <span data-icon="extra/flower" style="color:var(--sky-tint-2);width:80px;height:80px;left:30px;top:0"></span>
+        <span data-icon="main/squares" style="color:#7a4d00;width:94px;height:94px;left:0;top:30px"></span>
+      </div>
+    </section>
+    <div class="container">
+      <div class="blog-list" id="blog-list"></div>
+      <div class="toggle-more" style="padding-bottom:70px"><button class="btn" id="blog-more" aria-expanded="false">Show earlier <svg data-arrow="down"></svg></button></div>
+    </div>
+  </main>
+
+  <div data-include="footer"></div>
+
+  <script src="js/vendor/js-yaml.umd.min.js"></script>
+  <script src="js/site.js"></script>
+  <script>
+    /* Blog list: first 3 posts, then "Show earlier" reveals the rest */
+    (async function () {
+      await GU.ready;
+      const SHOW = 3, list = GU.$("#blog-list"), more = GU.$("#blog-more");
+      try {
+        const posts = await GU.loadYAML("content/blog/posts.yml");
+        list.innerHTML = posts.map((p, i) => `
+          <a class="post-row${i >= SHOW ? " is-extra" : ""}" href="post.html?p=${encodeURIComponent(p.slug)}" ${i >= SHOW ? "hidden" : ""}>
+            <div class="thumb"><img src="${GU.esc(p.image)}" alt="" loading="lazy"></div>
+            <div>
+              <time datetime="${GU.isoDate(p.date)}">${GU.fmtDate(p.date)}</time>
+              <h2>${GU.esc(p.title)}</h2>
+              <p>${GU.esc(p.excerpt)}</p>
+              <span class="text-link">Read article ${GU.arrowSVG()}</span>
+            </div>
+          </a>`).join("");
+        if (posts.length <= SHOW) more.parentElement.hidden = true;
+      } catch (e) { console.error(e); list.innerHTML = "<p>Could not load content/blog/posts.yml (see README.md).</p>"; }
+      more.addEventListener("click", () => {
+        const open = more.getAttribute("aria-expanded") !== "true";
+        GU.$$(".post-row.is-extra", list).forEach((el) => (el.hidden = !open));
+        more.setAttribute("aria-expanded", String(open));
+        more.innerHTML = open ? `Show fewer ${GU.arrowSVG("up")}` : `Show earlier ${GU.arrowSVG("down")}`;
+      });
+    })();
+  </script>
+</body>
+</html>

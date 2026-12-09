@@ -1,0 +1,96 @@
+# =====================================================================
+#  EVENTS  — used by the Programs page list, the RSVP popover,
+#            and the "Join us in-person" cards on Home + Programs.
+# ---------------------------------------------------------------------
+#  Tips for editing YAML:
+#   • Indentation matters — use spaces (not tabs), keep things lined up.
+#   • Put text that contains a colon ( : ) inside "quotes".
+#   • Dates are YYYY-MM-DD. Times are 24-hour "HH:MM" in quotes.
+#   • icon_a / icon_b: any file name from assets/icons (see icons.html)
+#   • color_a / color_b: any colour token, e.g. sky-tint, ink, sunset-mid
+# =====================================================================
+
+# The community participation session promoted on Home + Programs
+featured_session:
+  id: visioning-session-jan10
+  series: Community Visions Series
+  title: Community participation session
+  description: Be a part of the next community participation session to bring your collective vision to life.
+  date: 2027-01-10
+  start: "10:00"
+  end: "13:00"
+  location: Pershing / Biddy Mason Square, DTLA
+  price: Free
+
+# Programs page → "Upcoming Events".
+# The first 2 show by default; the rest appear under "Show all".
+upcoming:
+  - id: square-for-everyone
+    series: Community Visions Series
+    title: A Square For Everyone
+    description: Plant, play & share ideas for a greener, more welcoming park.
+    date: 2027-01-17
+    start: "11:00"
+    end: "15:00"
+    location: Pershing / Biddy Mason Square, DTLA
+    price: Free
+    icon_a: extra/flower
+    color_a: sky-tint
+    icon_b: main/arch-nested
+    color_b: ink
+
+  - id: dtla-artnight
+    series: Storefronts
+    title: DTLA ArtNight
+    description: Browse local art galleries, see sculptures in the square, and enjoy food from local vendors.
+    date: 2027-01-21
+    start: "11:00"
+    end: "15:00"
+    location: Pershing / Biddy Mason, DTLA
+    price: Free
+    icon_a: extra/flower
+    color_a: sky-tint
+    icon_b: main/rainbow
+    color_b: sunset-mid
+
+  - id: storefront-open-house
+    series: Storefronts
+    title: Vacant Storefront Open House
+    description: Tour three empty ground-floor spaces facing the Square and meet the landlords looking for pop-up tenants.
+    date: 2027-02-06
+    start: "10:00"
+    end: "14:00"
+    location: Title Guarantee Building, 411 W 5th St
+    price: Free
+    icon_a: extra/sparkle
+    color_a: sunset-tint
+    icon_b: main/squares
+    color_b: ink-2
+
+  - id: lunar-new-year-market
+    series: Park Programs
+    title: Lunar New Year Night Market
+    description: Food stalls from neighborhood restaurants, lantern-making with local artists, and live music on the lawn.
+    date: 2027-02-13
+    start: "17:00"
+    end: "21:00"
+    location: Pershing Square lawn, DTLA
+    price: Free
+    icon_a: extra/donut
+    color_a: sunset-tint
+    icon_b: main/circles
+    color_b: ink
+
+  - id: greening-workday
+    series: Park Greening
+    title: Saturday Greening Workday
+    description: Help plant native shade gardens along the Olive Street edge. Gloves, tools and coffee provided.
+    date: 2027-03-06
+    start: "09:00"
+    end: "12:00"
+    location: Olive St entrance, Pershing Square
+    price: Free
+    icon_a: extra/clover
+    color_a: sky-tint-2
+    icon_b: main/arch-lines
+    color_b: ink-2

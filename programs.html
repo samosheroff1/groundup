@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Programs — GroundUp</title>
+  <meta name="description" content="Events, parks programming, vacant storefront activations and community visioning around Pershing Square.">
+  <link rel="icon" href="assets/images/0_shared/logo.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="programs">
+  <div id="site-header" data-include="header"></div>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="page-hero bg-cream">
+      <div class="container">
+        <p class="kicker-row"></p>
+        <h1>Programs</h1>
+        <p class="lead">Check out our work around the Square and learn how you can take part.</p>
+      </div>
+      <div class="hero-icon icon-combo" aria-hidden="true" style="width:130px;height:130px">
+        <span data-icon="extra/flower" style="color:var(--sky-tint);width:90px;height:90px;left:0;top:0"></span>
+        <span data-icon="main/squares" style="color:var(--ink);width:80px;height:80px;left:42px;top:42px"></span>
+      </div>
+    </section>
+
+    <!-- ================= "SEE HOW WE" quick links (sticky bar) ================= -->
+    <nav class="see-how" aria-label="Program sections">
+      <div class="container">
+        <span class="label-txt">See how we:</span>
+        <div class="links">
+          <a href="#events">Events</a>
+          <a href="#event-planning">Plan large programs</a>
+          <a href="#storefronts">Fill empty storefronts</a>
+          <a href="#community">Build community vision</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ================= UPCOMING EVENTS (from content/events.yml) ================= -->
+    <section class="section bg-cream" id="events" style="scroll-margin-top:calc(var(--header-h) + 90px)">
+      <div class="container">
+        <h2>Upcoming Events</h2>
+        <div class="event-list" id="event-list"><!-- filled by js/programs.js --></div>
+        <div class="toggle-more"><button class="btn" id="events-toggle" aria-expanded="false">Show all <svg data-arrow="down"></svg></button></div>
+      </div>
+    </section>
+
+    <!-- ================= OUR PROGRAMS ================= -->
+    <section class="section programs-wrap">
+      <div class="container">
+        <h2>Our Programs</h2>
+
+        <!-- ----- 1. Event planning ----- -->
+        <article class="program reveal" id="event-planning">
+          <p class="eyebrow">Event planning</p>
+          <h3>Expanding the reach of parks programs</h3>
+          <p>Sitting at the crossroads of Downtown, this park represents the health of the city as a microcosm. When we take care of the park, we take care of our shared city heritage.</p>
+
+          <!-- Switcher: each pill swaps the image + caption below.
+               data-img = image path, data-caption = text shown above the image -->
+          <div class="switcher" data-switcher>
+            <div class="pill-row" data-single-select data-required-choice>
+              <button type="button" class="pill" aria-pressed="true"
+                data-img="assets/images/3_programs/olympics-village.jpg"
+                data-alt="Rendering of Pershing Square dressed as an Olympic festival village with banners, bunting and a soccer pitch"
+                data-caption="We're working with LA28 to bring festival events to Pershing Square, pairing parks programming with vacant storefront activations.">Olympics programming</button>
+              <button type="button" class="pill" aria-pressed="false"
+                data-img="assets/images/3_programs/park-greening-pergola.jpg"
+                data-alt="Rendering of a planted timber pergola shading the edge of the Square"
+                data-caption="Park Greening: shaded pergolas, native planting and comfortable seating turn the Square's hard edges into places to linger.">Park Greening</button>
+            </div>
+            <p class="switcher-caption" aria-live="polite"></p>
+            <div class="switcher-media">
+              <img src="assets/images/3_programs/olympics-village.jpg" alt="" width="2000" height="1273" loading="lazy">
+              <button class="expand-btn" data-lightbox aria-label="Enlarge image"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg></button>
+            </div>
+          </div>
+          <div class="program-cta">
+            <span>Want to learn more about our parks programming?</span>
+            <a class="btn" href="#newsletter">Sign up for events updates <svg data-arrow></svg></a>
+          </div>
+        </article>
+
+        <!-- ----- 2. Vacant storefronts ----- -->
+        <article class="program reveal" id="storefronts">
+          <p class="eyebrow">Vacant Storefronts</p>
+          <h3>Bringing activity to the Square</h3>
+          <p>Alongside Vacant to Vibrant and local landlords, we're turning the storefronts around Pershing Square / Biddy Mason Park into a shared indoor-outdoor destination.</p>
+
+          <div class="switcher" data-switcher>
+            <div class="pill-row" data-single-select data-required-choice>
+              <button type="button" class="pill" aria-pressed="true"
+                data-img="assets/images/3_programs/vacant-spaces-diagram.png"
+                data-img-mobile="assets/images/3_programs/vacant-spaces-diagram-mobile.jpg"
+                data-alt="Diagram of vacant storefronts around the Square, tagged with uses such as cowork, dine, art space and participate"
+                data-diagram="true"
+                data-caption="We're curating a series of uses that match current permits with community needs, surrounding the square with activity.">A shared outdoor space</button>
+              <button type="button" class="pill" aria-pressed="false"
+                data-img="assets/images/3_programs/empty-storefront.jpg"
+                data-alt="Three people planning inside an empty, sunlit storefront with tall windows"
+                data-caption="Empty storefront support: we walk tenants and landlords through permits, fit-out and funding so a dark space can open its doors in weeks, not months.">Empty storefront support</button>
+            </div>
+            <p class="switcher-caption" aria-live="polite"></p>
+            <div class="switcher-media diagram">
+              <img src="assets/images/3_programs/vacant-spaces-diagram.png" alt="" width="2632" height="1481" loading="lazy">
+              <button class="expand-btn" data-lightbox aria-label="Enlarge image"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg></button>
+            </div>
+          </div>
+
+          <div class="audience">
+            <article>
+              <div class="tag">For Tenants</div>
+              <div class="inner">
+                <h4><a href="get-involved.html?form=adopt">Plan a pop-up <svg data-arrow></svg></a></h4>
+                <p>Have an idea for a business that could belong in the Square? We'll provide you with the resources to bring your ideas to life, including:</p>
+                <ul><li>Space</li><li>Access to funding opportunities</li><li>Coaching</li><li>Logistics management</li></ul>
+                <p style="margin:0"><a href="get-involved.html?form=adopt">Contact us</a> to learn how you can get started!</p>
+              </div>
+            </article>
+            <article>
+              <div class="tag">For Landlords</div>
+              <div class="inner">
+                <h4><a href="get-involved.html?form=host">Host a business <svg data-arrow></svg></a></h4>
+                <p>Have an empty storefront near the Square? We'll match you with vetted local tenants and handle the details, including:</p>
+                <ul><li>Tenant matching</li><li>Access to funding opportunities</li><li>Permitting support</li><li>Logistics management</li></ul>
+                <p style="margin:0"><a href="get-involved.html?form=host">Contact us</a> to learn how you can get started!</p>
+              </div>
+            </article>
+          </div>
+        </article>
+
+        <!-- ----- 3. Community ----- -->
+        <article class="program reveal" id="community">
+          <p class="eyebrow">Community</p>
+          <h3>Planning the Square together</h3>
+          <p>Through hands-on workshops in the park, we invite neighbors, workers and visitors to imagine what Pershing Square / Biddy Mason Park could become — and help make it happen.</p>
+          <div class="switcher-media" style="margin-top:28px">
+            <img src="assets/images/3_programs/community-workshop.jpg" alt="Rendering of a community art workshop in the Square with easels, folding chairs and families" width="2000" height="1273" loading="lazy">
+            <button class="expand-btn" data-lightbox="assets/images/3_programs/community-workshop.jpg" data-caption="Community workshops in the Square" aria-label="Enlarge image"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg></button>
+          </div>
+          <div class="help-grid">
+            <div>
+              <h3 style="font-size:1.5rem">We're looking for your help!</h3>
+              <p>Have a vision for Pershing Square / Biddy Mason? We're collecting ideas from the community to implement in future programs.</p>
+              <a class="btn" href="get-involved.html?form=vision">Share your vision <svg data-arrow></svg></a>
+            </div>
+            <!-- Join us in-person card (date/time from content/events.yml → featured_session) -->
+            <div class="session-card" data-session-card>
+              <span class="deco deco-a" data-icon="extra/donut" aria-hidden="true"></span>
+              <span class="deco deco-b" data-icon="extra/flower-5" aria-hidden="true"></span>
+              <h3>Join us in-person</h3>
+              <p data-f="text">Be a part of the next community participation session to bring your collective vision to life.</p>
+              <p class="when" data-f="when" style="text-transform:none;font-weight:500">Jan 10 • Pershing/Biddy Mason Square</p>
+              <button class="btn" data-rsvp="" style="padding:.45em 1.3em;border-color:#bbb">RSVP</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- "Want to get involved?" breaker — shared, edit it in partials/get-involved.html -->
+    <div data-include="get-involved"></div>
+
+    <div data-include="newsletter"></div>
+  </main>
+
+  <div data-include="footer"></div>
+
+  <script src="js/vendor/js-yaml.umd.min.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/programs.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+# =====================================================================
+#  HOME → "Share your vision"
+#  Each pill shows an archival photo + caption in the carousel.
+#  Order here = order of the pills and the carousel.
+#  Images live in assets/images/1_home/history/
+#  (`start: true` marks the photo shown when the page first loads)
+# =====================================================================
+heading: Share your vision
+prompt: What does a Central Park for Los Angeles mean to you?
+
+items:
+  - pill: Space to relax
+    image: assets/images/1_home/history/fountain-1937.jpg
+    caption: An afternoon stroll past the fountain, Pershing Square, 1937
+
+  - pill: Entertainment
+    image: assets/images/1_home/history/birthday-1931.jpg
+    caption: A giant birthday cake for Los Angeles' 150th, Pershing Square, 1931
+
+  - pill: Green space
+    image: assets/images/1_home/history/drinking-fountain-1937.jpg
+    caption: Shade under the banana palms, Pershing Square, 1937
+
+  - pill: Meetup space
+    image: assets/images/1_home/history/library-1937.jpg
+    caption: "\"Borrow a book to read in the park\" — a Public Library reading table, 1937"
+
+  - pill: Organizing
+    image: assets/images/1_home/history/march-1983.jpg
+    caption: Marchers gather in the Square to make their voices heard, 1983
+
+  - pill: Festivals
+    image: assets/images/1_home/history/festival-1984.jpg
+    caption: A festival fills the Square, 1984
+
+  - pill: Events
+    image: assets/images/1_home/history/fair-1942.jpg
+    caption: Pershing Square, 1942
+    start: true
+
+# Extra photos used when someone types their own idea into "Add your own"
+extras:
+  - image: assets/images/1_home/history/victory-house-1941.jpg
+    caption: Crowds gather at the Victory House, Pershing Square, 1941
+  - image: assets/images/1_home/history/wartime-exhibit.jpg
+    caption: A public exhibition draws crowds downtown, 1940s
