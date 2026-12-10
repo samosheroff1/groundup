@@ -41,51 +41,101 @@
     - Vacant to Vibrant target zone
   photo: assets/images/5_get-involved/parcels/storefront-5th-st.jpg
 
-- id: fifth-hill-corner
-  footprint: "485564840277"
-  name: 5th & Hill Corner
-  address: 5th St & Hill St, NE corner
-  owner: Arcade Five Holdings LLC
-  leased_by: Unleased
-  phone: (213) 555-0127
-  updated: September 2026
+- id: park-fifth
+  footprint: "park-fifth"
+  name: Park Fifth
+  address: 5th St & Olive St, NE corner
+  owner: Mock owner — to be confirmed
+  leased_by: Residential tower with ground-floor retail
+  phone: (213) 555-0145
+  updated: December 2026
   status: popup
-  size: Medium
-  built: 1924
-  vacancy: 3 years
+  size: Large
+  built: 2021
+  vacancy: 1 year
   history:
-    - [2008, Shoe repair]
-    - [2015, Phone store]
-    - [2023, Vacant]
-  character: A corner storefront with original terrazzo floors and deep display windows, steps from the Metro entrance.
+    - [2008, Surface parking]
+    - [2021, New construction]
+    - [2025, Retail space available]
+  character: A newer residential tower on the long-vacant lot at 5th and Olive. Its ground floor looks straight onto the park — ideal for a café or community space. (Outline and height on the map are approximate.)
   history_image: ""
   eligibility:
-    - Permitted for retail, café on the side
+    - Retail shell, ready for tenant fit-out
     - No active liens
   incentives:
     - Eligible for community grants
     - Rent abatement for pop-ups (first 90 days)
+  photo: ""
+
+- id: fifth-hill-corner
+  footprint: "485564840277"
+  name: Pershing Square Building
+  address: 448 S Hill St
+  owner: JMF Development
+  leased_by: Unleased
+  phone: (213) 555-0127
+  updated: September 2026
+  status: popup
+  size: Small
+  built: 1924
+  vacancy: 3 years
+  history:
+    - [2008, Shoe repair]
+    - [2017, Sandwich Store]
+    - [2021, Vacant]
+  character: A corner storefront with original terrazzo floors and deep display windows, steps from the Metro entrance.
+  history_image: ""
+  eligibility:
+    - Certificate of Occupancy for food service
+  incentives:
+    - Eligible for community grants
   photo: assets/images/3_programs/empty-storefront.jpg
 
-- id: jewelry-center
-  footprint: "485178839776"
-  name: International Jewelry Center
-  address: 550 S Hill St
+- id: hill-street-retail
+  footprint: "485178839776-north"
+  name: Hill Street Ground-Floor Retail
+  address: Hill St, east side (between 5th & 6th)
   owner: Mock owner — to be confirmed
-  leased_by: Multiple tenants
+  leased_by: Unleased
   phone: (213) 555-0102
-  updated: August 2026
+  updated: December 2026
+  status: vacant
+  size: Medium
+  built: 1981
+  vacancy: 3 years
+  history:
+    - [2012, Jewelry wholesale]
+    - [2018, Electronics]
+    - [2023, Vacant]
+  character: Ground-floor retail facing the park across Hill Street, a few steps from the Metro entrance — a prime spot for a pop-up that spills onto the sidewalk.
+  history_image: ""
+  eligibility:
+    - Permitted for retail
+    - No active liens
+  incentives:
+    - Eligible for community grants
+    - Vacant to Vibrant target zone
+  photo: ""
+
+- id: bank-of-america
+  footprint: "485178839776-south"
+  name: Bank of America
+  address: Hill St & 6th St, NE corner
+  owner: Mock owner — to be confirmed
+  leased_by: Bank of America
+  phone: (213) 555-0103
+  updated: December 2026
   status: active
   size: Large
   built: 1981
   vacancy: Occupied
   history:
-    - [1981, Jewelry mart]
-    - [2026, Jewelry mart]
-  character: A landmark of the Jewelry District whose ground floor already brings daily foot traffic to the Hill Street edge of the park.
+    - [1981, Bank branch]
+    - [2026, Bank branch]
+  character: An active bank branch anchoring the corner of Hill and 6th, bringing steady daily foot traffic to the edge of the park.
   history_image: ""
   eligibility:
-    - Fully leased ground floor
+    - Active lease
   incentives:
     - Partner for shared events programming
   photo: ""
