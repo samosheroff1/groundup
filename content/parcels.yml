@@ -45,11 +45,11 @@
   footprint: "park-fifth"
   name: Park Fifth
   address: 5th St & Olive St, NE corner
-  owner: Mock owner — to be confirmed
-  leased_by: Residential tower with ground-floor retail
+  owner: MacFarlane Partners
+  leased_by: CBRE
   phone: (213) 555-0145
   updated: December 2026
-  status: popup
+  status: vacant
   size: Large
   built: 2021
   vacancy: 1 year
@@ -57,15 +57,15 @@
     - [2008, Surface parking]
     - [2021, New construction]
     - [2025, Retail space available]
-  character: A newer residential tower on the long-vacant lot at 5th and Olive. Its ground floor looks straight onto the park — ideal for a café or community space. (Outline and height on the map are approximate.)
-  history_image: ""
+  character: A newer residential tower on the long-vacant lot at 5th and Olive. Its ground floor looks straight onto the park — ideal for a café or community space. 
+  history_image: assets/images/5_get involved/parcels/philharmonic-auditorium.jpg
   eligibility:
     - Retail shell, ready for tenant fit-out
     - No active liens
   incentives:
     - Eligible for community grants
     - Rent abatement for pop-ups (first 90 days)
-  photo: ""
+  photo: assets/images/5_get involved/parcels/park-fifth.jpg
 
 - id: fifth-hill-corner
   footprint: "485564840277"
@@ -83,31 +83,30 @@
     - [2008, Shoe repair]
     - [2017, Sandwich Store]
     - [2021, Vacant]
-  character: A corner storefront with original terrazzo floors and deep display windows, steps from the Metro entrance.
-  history_image: ""
+  character: A corner storefront with original terrazzo floors and deep display windows, designed in the 1920s in the golden age of Downtown.
   eligibility:
     - Certificate of Occupancy for food service
   incentives:
     - Eligible for community grants
-  photo: assets/images/3_programs/empty-storefront.jpg
+  photo: assets/images/5_get involved/pershing-square-building.webp
 
 - id: hill-street-retail
   footprint: "485178839776-north"
-  name: Hill Street Ground-Floor Retail
-  address: Hill St, east side (between 5th & 6th)
-  owner: Mock owner — to be confirmed
-  leased_by: Unleased
+  name: International Jewelry Plaza
+  address: 540 S Hill St
+  owner: The Moinan Group
+  leased_by: Cushman & Wakefield
   phone: (213) 555-0102
   updated: December 2026
-  status: vacant
-  size: Medium
+  status: underway
+  size: large
   built: 1981
   vacancy: 3 years
   history:
     - [2012, Jewelry wholesale]
     - [2018, Electronics]
     - [2023, Vacant]
-  character: Ground-floor retail facing the park across Hill Street, a few steps from the Metro entrance — a prime spot for a pop-up that spills onto the sidewalk.
+  character: An open space in the largest jewelry building west of the Mississipi River, an anchor of the Jewelry District.
   history_image: ""
   eligibility:
     - Permitted for retail
@@ -115,13 +114,13 @@
   incentives:
     - Eligible for community grants
     - Vacant to Vibrant target zone
-  photo: ""
+  photo: assets/images/5_get involved/jewelry-center.webp
 
 - id: bank-of-america
   footprint: "485178839776-south"
-  name: Bank of America
-  address: Hill St & 6th St, NE corner
-  owner: Mock owner — to be confirmed
+  name: International Jewelry Plaza
+  address: 550 S Hill St
+  owner: The Moinan Group
   leased_by: Bank of America
   phone: (213) 555-0103
   updated: December 2026
@@ -132,20 +131,20 @@
   history:
     - [1981, Bank branch]
     - [2026, Bank branch]
-  character: An active bank branch anchoring the corner of Hill and 6th, bringing steady daily foot traffic to the edge of the park.
+  character: An active bank branch in the largest jewelry building west of the Mississipi River, an anchor of the Jewelry District.
   history_image: ""
   eligibility:
     - Active lease
   incentives:
     - Partner for shared events programming
-  photo: ""
+  photo: assets/images/5_get involved/jewelry-center.webp
 
 - id: hill-sixth-corner
   footprint: "485002839594"
-  name: Hill & 6th Corner
-  address: 6th St & Hill St, SE corner
-  owner: Sixth Street Properties
-  leased_by: Unleased
+  name: Western Jewelry Mart
+  address: 6060 S Hill St
+  owner: Western Gold Enterprises
+  leased_by: Oxford Properties
   phone: (213) 555-0119
   updated: November 2026
   status: popup
@@ -156,98 +155,69 @@
     - [2014, Sandwich shop]
     - [2020, Florist]
     - [2024, Vacant]
-  character: Permitted as a café that can sell food and beverages — a quick win for a pop-up opening.
+  character: A pop-up space in a building that became a jewelry hub after originating as a business headquarters
   history_image: ""
   eligibility:
     - Permitted as a café (food and beverages)
-    - No active liens
   incentives:
     - Eligible for community grants
     - Starter kit (furniture + signage) available
-  photo: ""
+  photo: assets/images/5_get involved/jewelry-mart.jpg
 
-- id: sixth-hill-cafe
-  footprint: "484853839630"
-  name: 6th Street Café Space
-  address: 6th St & Hill St, SW corner
-  owner: Gallery Row Holdings
-  leased_by: Unleased
+- id: sixth-hill-building
+  footprint: "sixth-hill-building"
+  name: 6th & Hill Corner Building
+  address: 404–410 W 6th St (6th & Hill, SW corner)
+  owner: Mock owner — to be confirmed
+  leased_by: Multiple tenants
   phone: (213) 555-0150
-  updated: October 2026
-  status: soon
-  size: Small
+  updated: December 2026
+  status: active
+  size: Large
   built: 1925
-  vacancy: 3 years
+  vacancy: 1 small storefront
   history:
     - [2011, Bakery]
-    - [2018, Café]
-    - [2023, Vacant]
-  character: A former bakery with its counter still in place. A pop-up café is scheduled to open here in spring 2027.
+    - [2018, Jewelry & services]
+    - [2026, Mostly leased]
+  character: A single building wrapping the corner of 6th and Hill, home to jewelry, salon and currency-exchange storefronts. Nearly full, with one small ground-floor space currently available.
   history_image: ""
   eligibility:
-    - Permitted as a restaurant (core + shell)
+    - Mostly leased; one small storefront available
   incentives:
-    - City permitting facilitation
-    - Vacant to Vibrant target zone
-  photo: ""
-
-- id: former-bank
-  footprint: "484814839771"
-  name: Former Bank Building
-  address: W 6th St, between Olive & Hill
-  owner: Mock owner — to be confirmed
-  leased_by: Unleased
-  phone: (213) 555-0174
-  updated: September 2026
-  status: vacant
-  size: Large
-  built: 1922
-  vacancy: 6 years
-  history:
-    - [2005, Bank branch]
-    - [2014, Notary & check cashing]
-    - [2020, Vacant]
-  character: A double-height former banking hall permitted for retail — ideal for coworking, exhibitions or a public forum.
-  history_image: assets/images/1_home/history/victory-house-1941.jpg
-  eligibility:
-    - Permitted for retail, former bank/notary
-    - Seismic retrofit complete
-  incentives:
-    - Eligible for community grants
-    - City permitting facilitation
-    - Vacant to Vibrant target zone
+    - Partner for shared events programming
+    - Eligible for community grants (vacant unit)
   photo: ""
 
 - id: olive-sixth-gallery
   footprint: "484669839800"
-  name: Olive & 6th Gallery Space
-  address: 6th St & Olive St, SE corner
-  owner: Sixth & Olive LLC
-  leased_by: Unleased
+  name: South OLIVE
+  address: 606 S Olive St
+  owner: 606 Olive LLC
+  leased_by: Robhana Group
   phone: (213) 555-0136
   updated: October 2026
   status: popup
-  size: Medium
+  size: Large
   built: 1929
   vacancy: 2 years
   history:
-    - [2013, Travel agency]
-    - [2019, Art gallery]
-    - [2024, Vacant]
-  character: Permitted as an art gallery / sales space, with large windows on two sides of the corner.
+    - [2015, City National Bank]
+    - [2026, Vacant]
+  character: A wide, spacious, well-lit goround floor space in a mid-century office tower
   history_image: ""
   eligibility:
-    - Permitted as an art gallery / sales space
+    - Permitted as sales space
   incentives:
-    - Eligible for community grants
-  photo: ""
+    - Tunnel to Pershing Square parking garage on P1
+  photo: assets/images/5_get involved/606-s-olive.webp
 
 - id: biltmore-olive
   footprint: "484830840428"
-  name: Biltmore Hotel — Olive St frontage
-  address: Olive St, west side
-  owner: Mock owner — to be confirmed
-  leased_by: Hotel retail bays
+  name: Biltmore Hotel
+  address: 506 S Grand Ave
+  owner: WHB Biltmore LLC
+  leased_by: KWP Real Estate
   phone: (213) 555-0110
   updated: July 2026
   status: active
@@ -256,9 +226,7 @@
   vacancy: Occupied
   history:
     - [1923, Hotel retail]
-    - [2026, Hotel retail]
-  character: The historic hotel's Olive Street face looks directly onto the park — a natural partner for events and visitor programs.
-  history_image: assets/images/1_home/history/fair-1942.jpg
+  character: The historic hotel's Olive Street face looks directly onto the park.
   eligibility:
     - Active hotel use
   incentives:
@@ -267,10 +235,10 @@
 
 - id: pacific-mutual
   footprint: "484539840236"
-  name: Pacific Mutual Building
+  name: Pac Mutual Building
   address: 523 W 6th St
-  owner: Mock owner — to be confirmed
-  leased_by: Unleased (ground floor)
+  owner: Pac Mutual Partners LLC
+  leased_by: Cushman & Wakefield
   phone: (213) 555-0198
   updated: November 2026
   status: soon
@@ -281,12 +249,12 @@
     - [2010, Restaurant]
     - [2019, Restaurant]
     - [2025, Vacant]
-  character: Permitted as a restaurant (core + shell). A winter "Meet me at Pershing" café and warming station is planned for this corner.
-  history_image: ""
+  character: An original headquarters for Pacific Mutual, and an official Los Angeles Historic-Cultural Monument
+  history_image: pacmutual-history.jpg
   eligibility:
     - Permitted as a restaurant (core + shell)
     - Ongoing permit process for food and alcohol service
   incentives:
     - City permitting facilitation
     - Eligible for community grants
-  photo: ""
+  photo: assets/images/5_get involved/pacmutual.png
